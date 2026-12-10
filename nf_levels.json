@@ -1,8 +1,8 @@
 {
-    "gammaPos": "7255, 7280",
-    "maxPlus": "7305",
-    "gammaFlip": "7250",
-    "gammaNeg": "7230, 7105, 7185, 7155",
-    "maxMinus": "7205",
+    "gammaPos": "",
+    "maxPlus": "",
+    "gammaFlip": "",
+    "gammaNeg": "",
+    "maxMinus": "",
     "expectedMove": "83"
 }
