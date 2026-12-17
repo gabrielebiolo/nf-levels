@@ -3,6 +3,6 @@
     "maxPlus": "7110",
     "gammaFlip": "7000",
     "gammaNeg": "6935, 6910, 6985",
-    "maxMinus": "",
+    "maxMinus": "6960",
     "expectedMove": "90"
 }
