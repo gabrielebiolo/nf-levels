@@ -1,7 +1,7 @@
 {
     "gammaPos": "7470, 7430, 7390, 7370, 7380, 7410, 7420",
     "maxPlus": "7480",
-    "gammaFlip": "",
+    "gammaFlip": "7350",
     "gammaNeg": "",
     "maxMinus": "",
     "expectedMove": "48"
